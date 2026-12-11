@@ -1,0 +1,34 @@
+name: 質問
+description: 使い方や設定についての質問
+title: "[質問] "
+labels: ["質問"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **ここに書いた内容は、だれでも見られます。** パスワード・ペアリングコード・会社名・お名前・連絡先・「サポート用の情報」のファイルは、書いたり貼ったりしないでください。
+  - type: input
+    id: version
+    attributes:
+      label: CocoMado の版
+      description: 管理画面（子機は設定画面）の右上に出ています
+      placeholder: 例：0.12.0
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: どのPCについての質問ですか
+      options:
+        - 親機
+        - 子機
+        - 両方・分からない
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 質問の内容
+      description: やりたいこと、試したこと、画面に出ている表示などを書いてください
+    validations:
+      required: true

@@ -1,0 +1,41 @@
+name: 不具合の報告
+description: 動かない、表示がおかしい、などの報告
+title: "[不具合] "
+labels: ["不具合"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **ここに書いた内容は、だれでも見られます。** パスワード・ペアリングコード・会社名・お名前・連絡先・「サポート用の情報」のファイルは、書いたり貼ったりしないでください（必要なときは、受け渡しの方法をこちらからご案内します）。
+  - type: input
+    id: version
+    attributes:
+      label: CocoMado の版
+      description: 管理画面（子機は設定画面）の右上に出ています。親機と子機で違うときは、両方書いてください
+      placeholder: 例：親機 0.12.0、子機 0.12.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows の版
+      placeholder: 例：Windows 11
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたこと
+      description: 何をしたら、どうなったか。画面に出た表示があれば、そのまま書いてください
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 本来はどうなってほしかったか
+  - type: dropdown
+    id: always
+    attributes:
+      label: いつも起きますか
+      options:
+        - いつも起きる
+        - ときどき起きる
+        - 1回だけ起きた
